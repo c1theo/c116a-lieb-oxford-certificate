@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this certificate or its zero-float verifiers, please cite it as below."
+title: "Zero-Float Certified Upper Bound for the Lieb-Oxford Constant (C_116a)"
+type: software
+authors:
+  - family-names: "Coleman"
+    given-names: "Theo"
+    affiliation: "BespokeWorks AI Ltd"
+date-released: "2026-12-27"
+license: MIT
+repository-code: "https://github.com/c1theo/c116a-lieb-oxford-certificate"
+keywords:
+  - "Lieb-Oxford constant"
+  - "density functional theory"
+  - "Coulomb exchange-correlation energy"
+  - "computer-assisted proof"
+  - "zero-float verification"
+  - "Bernstein polynomials"
+  - "Rogers simplex packing bound"
